@@ -1,0 +1,986 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://* ; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com https://accounts.google.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: https://* ; frame-src 'self' https://* ; connect-src 'self' https://* ;">
+  <script>
+    (function () {
+      
+      const originalWindowAdd = window.addEventListener;
+      const originalDocAdd = document.addEventListener;
+      window._capturedListeners = [];
+
+      window.addEventListener = function (type, listener, options) {
+        window._capturedListeners.push({ target: this, type, listener, options });
+        return originalWindowAdd.call(this, type, listener, options);
+      };
+
+      document.addEventListener = function (type, listener, options) {
+        window._capturedListeners.push({ target: this, type, listener, options });
+        return originalDocAdd.call(this, type, listener, options);
+      };
+
+      const n = () => { };
+      const c = window.console;
+      if (c) {
+        ['log', 'info', 'warn', 'error', 'debug', 'dir', 'table'].forEach(m => {
+          try {
+            Object.defineProperty(c, m, { get: () => n, set: () => n, configurable: false });
+          } catch (e) { c[m] = n; }
+        });
+      }
+    })();
+  </script>
+  
+
+  
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+
+  
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=3.0.4">
+  <link rel="stylesheet" href="chatbot.css?v=2.2.0">
+
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <meta name="monetag" content="70df82bbd4ba4d9523499462cd591868">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0b0f1a">
+  <meta name="msvalidate.01" content="EADFA347F32EA963DEE82C809CF23659" />
+  <meta name="google-site-verification" content="xq1qqabg2LOPemR8StsAUPTgQfPrUpMlbZtsKoyuxKI" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Free Fire Likes – Secure & Free Likes for Any UID</title>
+  <meta name="description"
+    content="Claim 200 FREE Likes and grow your profile instantly! Boost your Garena Free Fire UID safely and securely with our advanced auto-likes system. Enjoy fast delivery, real engagement, and a smooth process designed to enhance your gaming profile." />
+
+  <meta name="keywords"
+    content="ff 200 likes, how to get likes ff, unlimited likes ff, garena ff likes, freefire likes buy, ff likes bot, Free Fire, Free Fire Likes, FF Likes, Garena Free Fire, Free Fire UID Likes, Free Fire Likes Boost, Free FF Likes, FF UID Likes, Free Fire Like, Free Fire Account Likes, Free Fire Game Likes, Likes FF, Free Fire Popular UIDs, Free Fire Likes Tricks, FF Likes Sender, Free Fire Fan Site, Free Fire Likes Online, Free Fire Community, Garena Likes, FF Free Likes Online, Free Fire Likes Tips, FF Likes UID Boost, Free Fire Likes Ranking, Free Fire Like Booster" />
+  <meta name="author" content="FREEFIRE DEV - Official Free Fire Fansite & Tools" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://fflikes.freefire.dev/" />
+
+  <script type="application/ld+json">
+    {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Fire Likes Site",
+    "url": "https://fflikes.freefire.dev",
+    "image": "https://fflikes.freefire.dev/icon-192.png"
+    }
+  </script>
+
+  
+  
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="apple-touch-icon" sizes="180x180" href="/icon-192.png">
+  <link rel="apple-touch-icon" sizes="512x512" href="/icon-512.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/icon-192.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/icon-192.png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="shortcut icon" href="/favicon.ico">
+  
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="FF Likes">
+  <meta name="mobile-web-app-capable" content="yes">
+
+  <meta property="og:site_name" content="Free Fire Likes Site" />
+  <meta property="og:title" content="Free Fire Likes – Secure & Free Likes for Any UID" />
+  <meta property="og:description"
+    content="Send unlimited likes to any Free Fire UID, safely and instantly. Works across all regions." />
+  <meta property="og:url" content="https://fflikes.freefire.dev" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://fflikes.freefire.dev/icon-192.png" />
+  <meta property="og:image:width" content="180" />
+  <meta property="og:image:height" content="180" />
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Free Fire Likes – Secure & Free Likes for Any UID" />
+  <meta name="twitter:description"
+    content="Send unlimited likes to any Free Fire UID, safely and instantly. Works across all regions." />
+  <meta name="twitter:image" content="https://fflikes.freefire.dev/icon-192.png" />
+
+  <style>
+    @media (max-width: 600px) {
+      .hide-mobile {
+        display: none !important;
+      }
+    }
+
+    .dropdown-content.hidden {
+      display: none !important;
+    }
+
+    .activity-dropdown button:hover {
+      background: rgba(255, 255, 255, 0.15) !important;
+      color: #fff !important;
+    }
+
+    .activation-item {
+      font-size: 10px !important;
+      padding: 6px 0 !important;
+      border-bottom: 1px dashed rgba(255, 255, 255, 0.1);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #ccc;
+    }
+
+    .activation-item:last-child {
+      border-bottom: none;
+    }
+
+    .activation-item span {
+      color: #ffd700;
+      font-weight: 800;
+      font-size: 10px !important;
+    }
+
+    
+    .floating-help-btn {
+      position: fixed;
+      top: 85px; 
+      right: 20px;
+      z-index: 2000;
+      width: 45px;
+      height: 45px;
+      background: linear-gradient(135deg, #00ffea, #1100ff);
+      color: #000;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      font-weight: 800;
+      text-decoration: none;
+      box-shadow: 0 4px 15px rgba(255, 215, 0, 0.4);
+      transition: all 0.3s ease;
+      border: 2px solid rgba(0, 0, 0, 0.1);
+    }
+
+    .floating-help-btn:hover {
+      transform: scale(1.1) rotate(10deg);
+      box-shadow: 0 8px 25px rgba(255, 215, 0, 0.6);
+    }
+
+    @media (max-width: 768px) {
+      .floating-help-btn {
+        top: 75px;
+        right: 15px;
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+      }
+    }
+
+    .floating-reseller-btn {
+      position: fixed;
+      top: 145px; 
+      right: 20px;
+      z-index: 2000;
+      width: 45px;
+      height: 45px;
+      background: linear-gradient(135deg, #a855f7, #3b82f6);
+      color: #fff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      font-weight: 800;
+      text-decoration: none;
+      box-shadow: 0 4px 15px rgba(168, 85, 247, 0.4);
+      transition: all 0.3s ease;
+      border: 2px solid rgba(0, 0, 0, 0.1);
+    }
+
+    .floating-reseller-btn:hover {
+      transform: scale(1.1) rotate(-10deg);
+      box-shadow: 0 8px 25px rgba(168, 85, 247, 0.6);
+    }
+
+    @media (max-width: 768px) {
+      .floating-reseller-btn {
+        top: 127px;
+        right: 15px;
+        width: 40px;
+        height: 40px;
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+
+<body class="bg-v2-container">
+  <audio id="backgroundMusic" src="" autoplay loop hidden></audio>
+
+
+
+  
+  <div id="loginModal" class="modal-overlay hidden">
+    <div class="modal-content">
+      <h2 style="color:#ffd700; font-size:22px; font-weight:800; margin:0 0 10px;"><i class="fas fa-lock"
+          style="margin-right:8px;"></i> LOGIN TO FF LIKES</h2>
+      <p style="color:#bbb; font-size:14px; margin:0 0 24px; line-height:1.6;">Sign in with Google to get your unique
+        FFLIKE code and access the service</p>
+
+      <div id="g_id_onload" data-client_id="1036403496879-8s5lhs091l1ej922ir6442u82on6vupq.apps.googleusercontent.com"
+        data-callback="handleCredentialResponse" data-auto_prompt="false">
+      </div>
+
+      
+      <div
+        style="display:flex; justify-content:center; overflow:hidden; min-height:44px; margin:0 auto; max-width:100%;">
+        <div class="g_id_signin" data-type="standard" data-size="large" data-theme="filled_blue"
+          data-text="sign_in_with" data-shape="rectangular" data-logo_alignment="left" data-width="250"
+          id="gsiSigninBtn">
+        </div>
+      </div>
+
+      
+      <div id="googleFallbackBtn" style="margin-top: 12px; display: none; justify-content: center;">
+        <button onclick="window.signInWithGoogleFallback()"
+          style="display:flex; align-items:center; gap:10px; background:#4285F4; color:#fff; border:none; border-radius:8px; padding:12px 20px; font-size:15px; font-weight:600; font-family:'Outfit',sans-serif; cursor:pointer; box-shadow: 0 2px 8px rgba(66,133,244,0.4); width:100%; max-width:250px; justify-content:center; margin:0 auto;">
+          <svg width="20" height="20" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+            <path fill="#fff"
+              d="M44.5 20H24v8.5h11.8C34.7 33.9 29.8 37 24 37c-7.2 0-13-5.8-13-13s5.8-13 13-13c3.1 0 5.9 1.1 8.1 2.9l6.4-6.4C34.6 5.1 29.6 3 24 3 12.4 3 3 12.4 3 24s9.4 21 21 21c10.5 0 20-7.6 20-21 0-1.4-.1-2.7-.4-4z" />
+          </svg>
+          Sign in with Google
+        </button>
+      </div>
+
+      <div id="loginError" class="error-message hidden" style="color:#ff6b6b; margin-top:12px; font-size:13px;"></div>
+
+      <p style="margin-top: 20px; font-size: 13px; color: #888;">
+        By signing in, you agree to our terms of service
+      </p>
+    </div>
+  </div>
+
+  
+  <script>
+    (function () {
+      var checkCount = 0;
+      var maxChecks = 10; 
+      var checkGsi = setInterval(function () {
+        var gsiBtn = document.getElementById('gsiSigninBtn');
+        var fallback = document.getElementById('googleFallbackBtn');
+        checkCount++;
+
+        if (gsiBtn && gsiBtn.querySelector('iframe')) {
+          clearInterval(checkGsi);
+          return;
+        }
+
+        if (checkCount >= maxChecks) {
+          clearInterval(checkGsi);
+          if (fallback) fallback.style.display = 'flex';
+        }
+      }, 500);
+    })();
+  </script>
+
+  
+  <div id="userDashboardHeader" class="hidden">
+    <div class="dash-header-row">
+
+      
+      <div class="site-logo site-logo--compact">
+        <img src="images/ff_logo.png" alt="Free Fire Logo" class="site-logo__img" />
+        <div class="site-logo__text">
+          <div class="site-logo__title">FREE F<span class="site-logo__bolt"><i class="fas fa-bolt"></i></span>RE</div>
+          <div class="site-logo__subtitle">FF LIKES SITE</div>
+        </div>
+      </div>
+
+      
+      <div class="dh-user-info">
+        <img id="userAvatar" src="" referrerpolicy="no-referrer"
+          onerror="this.onerror=null; this.src='https://cdn-icons-png.flaticon.com/512/149/149071.png';"
+          class="dh-avatar">
+        <div class="dh-user-text">
+          <div class="dh-username" id="userName"></div>
+          <div class="dh-email" id="userEmail"></div>
+        </div>
+      </div>
+
+      
+      <div class="dh-card dh-card--purple">
+        <div class="dh-card__label">Your FFLK SITE ID</div>
+        <div class="dh-card__value" id="fflikeCode">LOADING...</div>
+        <button onclick="copyFFLIKECode()" class="dh-copy-btn"><i class="fas fa-copy"></i> Copy</button>
+      </div>
+
+      
+      <div class="dh-card" id="serverStatus">
+        <div class="dh-card__label">Server Status</div>
+        <div class="dh-card__value" id="serverTierBadge">Loading...</div>
+        <div class="dh-card__sub" id="vipTimer"></div>
+      </div>
+
+      
+      <div class="dh-card">
+        <div class="dh-card__label">Daily Likes</div>
+        <div class="dh-card__value" id="headerDailyUsage">0/50</div>
+        <div class="dh-card__sub" id="headerPriorityLevel">Priority: Low</div>
+        <div class="dh-card__sub" id="headerDailyResetCountdown"></div>
+      </div>
+
+      
+      <div class="dh-card" id="headerCoinStats">
+        <div class="dh-card__label">Coins</div>
+        <div class="dh-card__value" id="headerCoinBalance">0</div>
+        <div class="dh-card__sub" id="headerCoinHint">60 coins / send</div>
+      </div>
+
+      
+      <button id="headerActivityToggleBtn" onclick="toggleActivityDropdown()" class="dh-history-btn">
+        <i class="fas fa-history"></i> HISTORY
+      </button>
+
+      
+      <button onclick="logout()" class="dh-logout-btn">
+        <i class="fas fa-sign-out-alt"></i> Logout
+      </button>
+
+    </div>
+  </div>
+
+  
+  <header id="mainHeader"
+    style="background: rgba(0,0,0,0.85); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); padding: 12px 20px; position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; border-bottom: 1px solid rgba(255,215,0,0.2);">
+
+    
+    <div style="display: flex; justify-content: center; align-items: center;">
+      <div class="site-logo">
+        <img src="/images/ff_logo.png" alt="Free Fire Logo" class="site-logo__img" />
+        <div class="site-logo__text">
+          <div class="site-logo__subtitle">FF LIKES SITE</div>
+        </div>
+      </div>
+    </div>
+
+  </header>
+
+  <script>
+    
+    window.onload = function () {
+      setTimeout(() => {
+        const popup = document.getElementById("popup");
+        if (popup) popup.classList.add("show");
+      }, 2500);
+
+      
+      setTimeout(() => {
+        closePopup();
+      }, 17500);
+    };
+
+    function closePopup() {
+      const popup = document.getElementById("popup");
+      if (popup) popup.classList.remove("show");
+    }
+  </script>
+
+  
+  <button id="installBtn">
+    <i class="fas fa-download"></i> Install App
+  </button>
+
+  
+  <div class="container" id="entryScreen">
+    <h1 style="display:none;">Welcome to Free Fire Likes</h1>
+    <p class="fade-in-text">Click below to enter the dashboard</p>
+    <button onclick="enterDashboard()">Enter</button>
+    <div
+      style="margin-top:25px; background:rgba(0,0,0,0.45); border-radius:14px; padding:18px 22px; border:1px solid rgba(255,215,0,0.25); text-align:left;">
+      <h3
+        style="color:#ffd700; font-size:15px; font-weight:700; margin:0 0 12px; text-transform:uppercase; letter-spacing:1px;">
+        <i class="fas fa-bolt" style="color:#ffd700; margin-right:8px;"></i> How to Use
+      </h3>
+      <ol style="color:#ccc; font-size:13px; line-height:2; padding-left:18px; margin:0;">
+        <li>Click <strong style="color:#fff">Enter</strong> — skip the new tab and come back</li>
+        <li>Select your <strong style="color:#fff">Region</strong> and enter your <strong
+            style="color:#fff">UID</strong></li>
+        <li>Click <strong style="color:#fff">Unlock</strong> and skip the new tab again</li>
+        <li>Hit <strong style="color:#ffd700">Send Likes</strong> within 3 seconds! <i class="fas fa-bullseye"
+            style="color:#ffd700"></i></li>
+      </ol>
+    </div>
+  </div>
+
+  
+  <div class="container hidden" id="dashboard">
+    
+    <div id="freeNotification" class="notice-banner hidden">
+      <i class="fas fa-exclamation-triangle"></i>
+      <span>Free server likes are limited and only work at specific times.</span>
+      <i class="fas fa-times notice-close" onclick="dismissNotice()"></i>
+    </div>
+
+
+    
+    <div id="dashboardWelcomeCard" class="dashboard-main-card">
+
+      
+      <div class="dash-header">
+        <div class="profile-group">
+          <div class="avatar-circle">
+            <img id="dashboardUserAvatar" src="/images/ff_logo.png" alt="Avatar" referrerpolicy="no-referrer"
+              onerror="this.onerror=null; this.src='https://cdn-icons-png.flaticon.com/512/149/149071.png';">
+          </div>
+          <div class="user-details">
+            <div class="user-name" id="dashboardUserName">User</div>
+            <div class="user-email">Logged in via Google</div>
+          </div>
+        </div>
+
+        <div class="server-status-badge">
+          <i class="fas fa-star"></i> <span id="dashboardStatus">Free Server</span>
+          <div class="expiry-text" id="dashboardExpiryText">Expires in 30 days</div>
+        </div>
+
+        
+        <div class="dash-user-code-box">
+          <div class="code-label">Your FFLIKE Code</div>
+          <div class="code-value" id="dashboardUserCode">LOADING...</div>
+          <button onclick="copyFFLIKECode()" class="copy-btn">
+            <i class="fas fa-copy"></i> Copy Code
+          </button>
+        </div>
+
+        <div class="header-stats">
+          <div class="stat-box">
+            <div class="stat-label">Coins</div>
+            <div class="stat-value" id="dashboardCoinBalance">0</div>
+            <div class="stat-sub">VIP: 60 coins / send</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">Daily Likes</div>
+            <div class="stat-value" id="dashboardDailyUsage">0/50</div>
+            <div class="stat-sub" id="dashboardPriorityLevel">Priority: Low</div>
+            <div class="stat-sub" id="dashboardDailyResetCountdown"></div>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="dash-balance-row">
+        <div class="balance-item">
+          <div class="label">Balance</div>
+          <div class="value-big" id="dashboardDisplayBalance">0</div>
+        </div>
+        <div class="balance-item" id="dashboardDiamondBox">
+          <div class="label" style="color: #b388ff;"><i class="fas fa-gem"></i> Diamonds</div>
+          <div class="value-big" id="dashboardDiamondBalance" style="color: #b388ff;">0</div>
+        </div>
+        <div class="cost-item">
+          <div class="label">Cost</div>
+          <div class="value-big-cost" id="dashboardDisplayCost">60 coins / send</div>
+        </div>
+      </div>
+
+      
+      <div class="dash-actions">
+        <button id="claimDailyCoinsBtn" onclick="claimDailyCoins()" class="claim-btn">
+          <i class="fas fa-gift"></i> Claim Daily 30 Coins
+        </button>
+        <button id="updateStatsBtn" onclick="refreshUserData()"
+          style="margin-top: 8px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); color: #888; padding: 8px 20px; border-radius: 50px; font-size: 11px; cursor: pointer; font-weight: 600; transition: 0.2s;">
+          <i class="fas fa-sync-alt"></i> Update Stats
+        </button>
+        <div id="dailyCoinCountdown" class="countdown-text"></div>
+        <div id="firstLoginBonusHint" class="sub-hint">First login gives you <b>25 coins</b> automatically.</div>
+
+        
+        <div class="diamond-checkin-card" id="diamondCheckinCard">
+          <div class="diamond-checkin-header">
+            <div class="diamond-checkin-title">
+              <i class="fas fa-gem"></i> 7-Day Check-In
+            </div>
+            <div class="diamond-balance-pill">
+              <i class="fas fa-gem"></i>
+              <span id="diamondBalanceCount">0</span> Diamonds
+            </div>
+          </div>
+
+          
+          <div class="diamond-tagline">
+            Claim daily coins for <strong>7 days straight</strong> to earn <strong>1 💎</strong> — redeem for <strong>200 Likes</strong>
+          </div>
+
+          
+          <div class="diamond-days-row" id="diamondDaysRow">
+            <div class="diamond-day" data-day="1"><div class="diamond-day-circle upcoming">1</div><span class="diamond-day-label">Day 1</span></div>
+            <div class="diamond-day-line empty"></div>
+            <div class="diamond-day" data-day="2"><div class="diamond-day-circle upcoming">2</div><span class="diamond-day-label">Day 2</span></div>
+            <div class="diamond-day-line empty"></div>
+            <div class="diamond-day" data-day="3"><div class="diamond-day-circle upcoming">3</div><span class="diamond-day-label">Day 3</span></div>
+            <div class="diamond-day-line empty"></div>
+            <div class="diamond-day" data-day="4"><div class="diamond-day-circle upcoming">4</div><span class="diamond-day-label">Day 4</span></div>
+            <div class="diamond-day-line empty"></div>
+            <div class="diamond-day" data-day="5"><div class="diamond-day-circle upcoming">5</div><span class="diamond-day-label">Day 5</span></div>
+            <div class="diamond-day-line empty"></div>
+            <div class="diamond-day" data-day="6"><div class="diamond-day-circle upcoming">6</div><span class="diamond-day-label">Day 6</span></div>
+            <div class="diamond-day-line empty"></div>
+            <div class="diamond-day" data-day="7"><div class="diamond-day-circle reward"><i class="fas fa-gem"></i></div><span class="diamond-day-label reward-label">Reward</span></div>
+          </div>
+
+          
+          <div class="diamond-progress-track">
+            <div class="diamond-progress-fill" id="diamondProgressFill" style="width: 0%"></div>
+          </div>
+          <div class="diamond-progress-info">
+            <span class="diamond-progress-text"><span id="diamondStreakNum">0</span>/7 Days</span>
+            <span class="diamond-streak-warning"><i class="fas fa-exclamation-triangle"></i> Miss a day = reset</span>
+          </div>
+        </div>
+        
+
+        <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 10px; width: 100%;">
+          <a id="buyCoinsBtnCard" href="purchase" class="buy-coins-btn"
+            style="background: linear-gradient(135deg, #ffd700, #ff8c00); color: #000; font-weight: 800; text-decoration: none; display: flex; align-items: center; justify-content: center; padding: 12px; border-radius: 50px;">
+            <i class="fas fa-coins" style="margin-right: 8px;"></i> Buy Coins
+          </a>
+
+          <div id="manageAutoLikesBtn" class="hidden" onclick="handleAutoLikesClick()"
+            style="background: linear-gradient(135deg, #a855f7, #7c3aed); color: #fff; font-weight: 800; text-decoration: none; display: flex; align-items: center; justify-content: center; padding: 12px; border-radius: 50px; cursor: pointer; position: relative; overflow: hidden; transition: 0.3s;">
+            <i id="autoLikesBtnIcon" class="fas fa-magic" style="margin-right: 8px;"></i>
+            <span id="autoLikesBtnText">Manage Auto-Likes</span>
+            
+            <div id="autoLikesLockOverlay" class="hidden"
+              style="position: absolute; inset: 0; background: rgba(0,0,0,0.55); display: flex; align-items: center; justify-content: center; border-radius: 50px; gap: 8px; backdrop-filter: blur(1px);">
+              <i class="fas fa-lock" style="font-size: 13px; color: #ffd700;"></i>
+              <span style="font-size: 12px; color: #ffd700; font-weight: 800; letter-spacing: 0.5px;">VIP ONLY</span>
+            </div>
+          </div>
+
+        </div>
+
+        <button onclick="logout()" class="logout-btn-card">
+          <i class="fas fa-sign-out-alt"></i> Logout
+        </button>
+      </div>
+
+      
+
+      
+
+    </div>
+
+    
+    <div id="adBanner" style="display: none; margin-bottom: 20px; text-align: center;"></div>
+
+    <div id="vipMiniLogs" class="dashboard-main-card hidden"
+      style="margin-top: 20px; padding: 20px; border: 1px solid rgba(255,215,0,0.1); background: rgba(255,215,0,0.02);">
+      <div
+        style="font-weight: 800; font-size: 0.9rem; color: #ffd700; margin-bottom: 15px; display: flex; justify-content: space-between; align-items: center;">
+        <span><i class="fas fa-robot"></i> AUTO-LIKE SUMMARY</span>
+        <a href="autolike"
+          style="color: #aaa; text-decoration: none; font-size: 0.7rem; background: rgba(255,255,255,0.05); padding: 5px 12px; border-radius: 12px; transition: 0.3s;">View
+          Settings</a>
+      </div>
+      <div id="miniLogsList" style="font-size: 0.8rem; color: #ccc; line-height: 1.6;">
+        <div style="text-align: center; color: #666; padding: 10px;">Loading auto-activity...</div>
+      </div>
+    </div>
+
+    <h3 style="color: #fff; text-align: center; margin-bottom: 20px;"><i class="fas fa-bullseye"
+        style="color:#ffd700; margin-right:8px;"></i> Select Your Region</h3>
+    <div class="region-buttons">
+      <button class="region-button" onclick="selectRegion('sg')" title="Singapore">SG</button>
+      <button class="region-button" onclick="selectRegion('ind')"
+        title="India">IND</button>
+      <button class="region-button" onclick="selectRegion('ru')" title="Russia">RU</button>
+      <button class="region-button" onclick="selectRegion('id')" title="Indonesia">ID</button>
+      <button class="region-button" onclick="selectRegion('me')" title="Middle East">ME</button>
+      <button class="region-button disabled" onclick="showToast('BR region is under maintenance', 'error')"
+        title="Maintenance">BR</button>
+      <button class="region-button" onclick="selectRegion('vn')" title="Vietnam">VN</button>
+      <button class="region-button" onclick="selectRegion('bd')" title="Bangladesh">BD</button>
+      <button class="region-button" onclick="selectRegion('pk')" title="Pakistan">PK</button>
+      <button class="region-button" onclick="selectRegion('eu')" title="Europe">EU</button>
+      <button class="region-button" onclick="selectRegion('tw')" title="Taiwan">TW</button>
+      <button class="region-button" onclick="selectRegion('th')" title="Thailand">TH</button>
+      <button class="region-button disabled" onclick="showToast('SAC region is under maintenance', 'error')"
+        title="Maintenance">SAC</button>
+      <button class="region-button disabled" onclick="showToast('NA region is under maintenance', 'error')"
+        title="Maintenance">NA</button>
+    </div>
+
+    <div class="form-section">
+      <label><i class="fas fa-user-tag" style="margin-right:6px;"></i> UID:</label>
+      <input type="text" id="uid" placeholder="Enter your Free Fire UID" />
+      <div style="font-size: 12px; color: #aaa; margin-top: 5px;">Enter your Free Fire Player ID (e.g., 1234567890)
+      </div>
+    </div>
+
+    <div class="form-section">
+      <div id="turnstile-widget" class="cf-turnstile" data-sitekey="0x4AAAAAACZG7oVTagYhmfFB" data-theme="dark"
+        data-appearance="execute" data-callback="onTurnstileSuccess"></div>
+    </div>
+
+    
+    <div class="form-section hidden" id="diamondModeBanner" style="text-align: center;">
+      <div style="background: rgba(15,12,30,0.92); border: 2px solid rgba(124,77,255,0.6); border-radius: 16px; padding: 18px 20px; box-shadow: 0 0 20px rgba(124,77,255,0.2), inset 0 0 30px rgba(124,77,255,0.05);">
+        <div style="font-size: 24px; margin-bottom: 8px;">💎</div>
+        <div style="color: #ce93d8; font-weight: 800; font-size: 15px; letter-spacing: 1px; margin-bottom: 6px; text-shadow: 0 0 10px rgba(206,147,216,0.3);">DIAMOND MODE ACTIVE</div>
+        <div style="color: #e0e0e0; font-size: 13px; line-height: 1.6;">You have <strong style="color: #b388ff; font-size: 15px;" id="diamondModeCount">1</strong> Diamond — eligible for <strong style="color: #ffd700; font-size: 15px;">200 FREE Likes!</strong></div>
+        <div style="color: #999; font-size: 11px; margin-top: 8px; padding-top: 8px; border-top: 1px solid rgba(255,255,255,0.08);"><i class="fas fa-info-circle" style="color: #7c4dff;"></i> Send button is unlocked. 1 diamond will be used per send.</div>
+      </div>
+    </div>
+
+    <div class="form-section" id="unlockButtonSection">
+      <button onclick="getSecret()">
+        <i class="fas fa-unlock-alt"></i> Click to unlock Send Likes button
+      </button>
+      <div id="progressContainer">
+        <div id="progressBar"></div>
+        <span id="progressLabel">Loading... 0%</span>
+      </div>
+      <div style="font-size: 12px; color: #aaa; margin-top: 10px;">
+        ⏳ This process verifies your account and prepares the like request
+      </div>
+    </div>
+
+    <div class="form-section-send" style="display:flex; justify-content:center; align-items:center;">
+      <button id="sendBtn" class="hidden" onclick="sendLikes()"
+        style="background: linear-gradient(135deg, #93fbf1 0%, #6825ba 100%); width:auto; max-width:260px; padding:14px 32px; font-size:15px; border-radius:50px; letter-spacing:0.5px;">
+        <i class="fas fa-paper-plane"></i> Send Likes Now
+      </button>
+    </div>
+    <div id="unlock-ad-container" class="hidden"></div>
+
+    <div id="loadingSpinner" class="hidden">
+      <div class="spinner"></div>
+      <p>✨ Sending likes... Please wait.</p>
+    </div>
+
+    <div id="tokenTimer" class="token-timer"></div>
+    <div id="status" class="success hidden"></div>
+    <div id="error" class="error hidden"></div>
+
+    
+    <div id="dashboardInstructions" style="margin-top:25px;">
+      <div
+        style="background:rgba(0,0,0,0.45); border-radius:16px; border:1px solid rgba(255,215,0,0.15); overflow:hidden;">
+        
+        <div
+          style="background:linear-gradient(135deg,rgba(255,215,0,0.08),rgba(168,85,247,0.08)); padding:12px 16px; border-bottom:1px solid rgba(255,255,255,0.06); text-align:center;">
+          <span style="color:#ffd700; font-size:12px; font-weight:800; text-transform:uppercase; letter-spacing:1px;">
+            <i class="fas fa-crown" style="margin-right:6px;"></i>Free vs VIP
+          </span>
+        </div>
+        
+        <div style="padding:8px 14px 4px; font-size:12px;">
+          
+          <div
+            style="display:grid; grid-template-columns:1fr 1fr 1fr; padding:7px 0; border-bottom:1px solid rgba(255,255,255,0.06);">
+            <div></div>
+            <div style="text-align:center; color:#4ade80; font-size:11px; font-weight:800; text-transform:uppercase;">
+              <i class="fas fa-shield" style="margin-right:3px;"></i>Free
+            </div>
+            <div style="text-align:center; color:#ffd700; font-size:11px; font-weight:800; text-transform:uppercase;">
+              <i class="fas fa-crown" style="margin-right:3px;"></i>VIP
+            </div>
+          </div>
+          
+          <div
+            style="display:grid; grid-template-columns:1fr 1fr 1fr; padding:8px 0; border-bottom:1px solid rgba(255,255,255,0.04); align-items:center;">
+            <div style="color:#aaa; font-size:11px;">Daily Sends</div>
+            <div style="text-align:center; color:#ccc; font-weight:700;">1 / day</div>
+            <div style="text-align:center; color:#ffd700; font-weight:700;">1–3 / day</div>
+          </div>
+          
+          <div
+            style="display:grid; grid-template-columns:1fr 1fr 1fr; padding:8px 0; border-bottom:1px solid rgba(255,255,255,0.04); align-items:center;">
+            <div style="color:#aaa; font-size:11px;">Ads</div>
+            <div style="text-align:center; color:#f87171;"><i class="fas fa-circle-xmark"></i> Required</div>
+            <div style="text-align:center; color:#4ade80;"><i class="fas fa-circle-check"></i> Ad-Free</div>
+          </div>
+          
+          <div
+            style="display:grid; grid-template-columns:1fr 1fr 1fr; padding:8px 0; border-bottom:1px solid rgba(255,255,255,0.04); align-items:center;">
+            <div style="color:#aaa; font-size:11px;">Auto-Likes</div>
+            <div style="text-align:center; color:#f87171;"><i class="fas fa-lock"></i> Locked</div>
+            <div style="text-align:center; color:#4ade80;"><i class="fas fa-circle-check"></i> Included</div>
+          </div>
+          
+          <div
+            style="display:grid; grid-template-columns:1fr 1fr 1fr; padding:8px 0; border-bottom:1px solid rgba(255,255,255,0.04); align-items:center;">
+            <div style="color:#aaa; font-size:11px;">Priority</div>
+            <div style="text-align:center; color:#ccc;">Low</div>
+            <div style="text-align:center; color:#ffd700; font-weight:700;">High</div>
+          </div>
+          
+          <div style="display:grid; grid-template-columns:1fr 1fr 1fr; padding:8px 0; align-items:center;">
+            <div style="color:#aaa; font-size:11px;">Coin Cost</div>
+            <div style="text-align:center; color:#ccc;">60 / send</div>
+            <div style="text-align:center; color:#ffd700; font-weight:700;">60 / send</div>
+          </div>
+        </div>
+        
+        <div style="padding:10px 16px 14px; text-align:center;">
+          <a href="purchase"
+            style="display:inline-block; background:linear-gradient(135deg,#ffd700,#ff8c00); color:#000; font-weight:800; font-size:12px; text-decoration:none; padding:9px 26px; border-radius:50px; letter-spacing:0.5px;">
+            <i class="fas fa-bolt" style="margin-right:5px;"></i>Upgrade to VIP
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+
+
+  <div class="community-links"><br>
+    <p>Join our community:</p>
+    <a href="https://discord.gg/pkesP6v9" target="_blank" class="discord-button">Join Discord</a>
+    <a href="https://whatsapp.com/channel/0029VbAVH8d2ZjCoQL5G8h2o" target="_blank" class="whatsapp-button">Join
+      WhatsApp</a>
+  </div>
+
+  <div class="footer" style="font-size: 14px; font-family: sans-serif;">
+    <p>
+      <strong>API Compliance Notice:</strong> All requests are handled securely on the server-side, with proper
+      validation and rate limiting in place to ensure safe and fair usage across all supported regions.
+    </p>
+    <p>
+      ReachME / ContactMe <a href="/cdn-cgi/l/email-protection#26404a474b436640544343404f544308424350"><span class="__cf_email__" data-cfemail="cdaba1aca0a88dabbfa8a8aba4bfa8e3a9a8bb">[email&#160;protected]</span></a> · <a href="terms">Terms & Conditions</a> · <a href="privacy">Privacy Policy</a> · <a href="/reseller-program" style="color: #ffd700; font-weight: 800;">Reseller Program</a>
+    </p>
+  </div>
+
+
+
+  
+  <div id="historyCornerGroup" class="hidden"
+    style="position: fixed; top: 12px; right: 15px; z-index: 2000 !important;">
+    <div class="activity-dropdown" style="position: relative;">
+      <button id="activityToggleBtn" onclick="toggleActivityDropdown()"
+        style="padding: 5px 10px; background: rgba(0,0,0,0.8); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border: 1px solid rgba(255,215,0,0.4); border-radius: 8px; color: #ffd700; cursor: pointer; display: flex; align-items: center; gap: 4px; font-size: 11px; font-weight: 800; transition: 0.2s; box-shadow: 0 4px 15px rgba(0,0,0,0.5);">
+        <i class="fas fa-history" style="font-size: 13px;"></i>
+        <span class="hide-mobile" style="font-size: 10px; letter-spacing: 0.5px;">HISTORY</span>
+      </button>
+    </div>
+  </div>
+
+  
+  <div id="whatsNewOverlay" class="hidden" style="position: fixed; top: 0; left: 0; right: 0; bottom: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.7); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); z-index: 99999; display: none; justify-content: center; align-items: center; padding: 16px; box-sizing: border-box; overflow-y: auto;">
+    <div id="whatsNewModal" style="background: rgba(12,10,28,0.98); border: 2px solid rgba(124,77,255,0.5); border-radius: 22px; width: 100%; max-width: 420px; overflow: hidden; box-shadow: 0 8px 60px rgba(124,77,255,0.3), 0 0 0 1px rgba(255,255,255,0.05); animation: wnSlideIn 0.4s ease-out; margin: auto;">
+      
+      <div style="background: linear-gradient(135deg, rgba(124,77,255,0.35), rgba(99,102,241,0.2)); padding: 16px 20px; display: flex; justify-content: space-between; align-items: center;">
+        <div style="display: flex; align-items: center; gap: 10px;">
+          <span style="background: #ffd700; color: #000; font-size: 9px; font-weight: 800; padding: 3px 10px; border-radius: 20px; letter-spacing: 1px;">NEW</span>
+          <span style="color: #e0e0e0; font-weight: 700; font-size: 15px;">🔔 What's New</span>
+        </div>
+        <button onclick="dismissWhatsNew()" style="background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15); color: #aaa; padding: 6px 16px; border-radius: 20px; font-size: 11px; cursor: pointer; transition: 0.2s; font-weight: 600;" onmouseover="this.style.background='rgba(255,255,255,0.15)'" onmouseout="this.style.background='rgba(255,255,255,0.08)'">✕ Dismiss</button>
+      </div>
+      
+      <div id="whatsNewSlides" style="padding: 24px 24px 20px; min-height: 200px;">
+        <div class="wn-slide" data-slide="1">
+          <div style="text-align: center; margin-bottom: 14px;"><span style="font-size: 40px;">💎</span></div>
+          <div style="color: #ce93d8; font-weight: 800; font-size: 18px; text-align: center; margin-bottom: 12px;">7-Day Diamond Check-In</div>
+          <div style="color: #bbb; font-size: 13px; line-height: 1.9; text-align: center;">We've introduced a brand new <strong style="color: #fff;">Diamond Reward System!</strong><br>Claim your daily coins <strong style="color: #ffd700;">7 days in a row</strong> to earn <strong style="color: #b388ff;">1 Diamond 💎</strong><br>Each diamond gives you <strong style="color: #ffd700;">200 FREE Likes</strong> — no coins needed!</div>
+        </div>
+        <div class="wn-slide" data-slide="2" style="display: none;">
+          <div style="color: #ce93d8; font-weight: 800; font-size: 17px; text-align: center; margin-bottom: 18px;">📋 How It Works</div>
+          <div style="display: flex; flex-direction: column; gap: 14px; padding: 0 6px;">
+            <div style="display: flex; align-items: center; gap: 12px;"><span style="background: #7c4dff; color: #fff; min-width: 26px; height: 26px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 800;">1</span><span style="color: #ddd; font-size: 13px;">Click <strong style="color: #ffd700;">"Claim Daily 30 Coins"</strong> every day</span></div>
+            <div style="display: flex; align-items: center; gap: 12px;"><span style="background: #7c4dff; color: #fff; min-width: 26px; height: 26px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 800;">2</span><span style="color: #ddd; font-size: 13px;">Your <strong style="color: #b388ff;">streak</strong> advances each consecutive day (1→2→...→7)</span></div>
+            <div style="display: flex; align-items: center; gap: 12px;"><span style="background: #7c4dff; color: #fff; min-width: 26px; height: 26px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 800;">3</span><span style="color: #ddd; font-size: 13px;">On <strong style="color: #ffd700;">Day 7</strong> → you earn <strong style="color: #b388ff;">1 Diamond 💎</strong> automatically</span></div>
+            <div style="display: flex; align-items: center; gap: 12px;"><span style="background: #ff5252; color: #fff; min-width: 26px; height: 26px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 800;">!</span><span style="color: #ff8a80; font-size: 13px;"><strong>Miss a day?</strong> Streak resets to Day 1!</span></div>
+          </div>
+        </div>
+        <div class="wn-slide" data-slide="3" style="display: none;">
+          <div style="color: #ce93d8; font-weight: 800; font-size: 17px; text-align: center; margin-bottom: 18px;">🚀 Diamond Mode</div>
+          <div style="display: flex; flex-direction: column; gap: 14px; padding: 0 6px;">
+            <div style="display: flex; align-items: center; gap: 12px;"><span style="font-size: 18px;">💎</span><span style="color: #ddd; font-size: 13px;">When you own a diamond, <strong style="color: #b388ff;">Diamond Mode</strong> activates automatically</span></div>
+            <div style="display: flex; align-items: center; gap: 12px;"><span style="font-size: 18px;">🔓</span><span style="color: #ddd; font-size: 13px;">The unlock button <strong style="color: #ffd700;">disappears</strong> — Send Likes is directly available</span></div>
+            <div style="display: flex; align-items: center; gap: 12px;"><span style="font-size: 18px;">❤️</span><span style="color: #ddd; font-size: 13px;">Each send gives <strong style="color: #ffd700;">200 Likes</strong> and costs <strong style="color: #b388ff;">1 Diamond</strong> (no coins)</span></div>
+            <div style="display: flex; align-items: center; gap: 12px;"><span style="font-size: 18px;">🔄</span><span style="color: #ddd; font-size: 13px;">After diamonds run out → back to <strong style="color: #ccc;">coin-based mode</strong></span></div>
+          </div>
+        </div>
+      </div>
+      
+      <div style="display: flex; justify-content: center; align-items: center; gap: 18px; padding: 14px 24px 18px; border-top: 1px solid rgba(255,255,255,0.06);">
+        <button onclick="prevWhatsNewSlide()" id="wnPrevBtn" style="background: rgba(124,77,255,0.15); border: 1px solid rgba(124,77,255,0.3); color: #b388ff; padding: 6px 16px; border-radius: 20px; font-size: 12px; cursor: pointer; opacity: 0.4; font-weight: 600;" disabled>← Prev</button>
+        <div id="wnDots" style="display: flex; gap: 7px;">
+          <span class="wn-dot active" data-dot="1" style="width: 8px; height: 8px; border-radius: 50%; background: #7c4dff; transition: 0.3s;"></span>
+          <span class="wn-dot" data-dot="2" style="width: 8px; height: 8px; border-radius: 50%; background: rgba(255,255,255,0.2); transition: 0.3s;"></span>
+          <span class="wn-dot" data-dot="3" style="width: 8px; height: 8px; border-radius: 50%; background: rgba(255,255,255,0.2); transition: 0.3s;"></span>
+        </div>
+        <button onclick="nextWhatsNewSlide()" id="wnNextBtn" style="background: rgba(124,77,255,0.15); border: 1px solid rgba(124,77,255,0.3); color: #b388ff; padding: 6px 16px; border-radius: 20px; font-size: 12px; cursor: pointer; font-weight: 600;">Next →</button>
+      </div>
+    </div>
+  </div>
+
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="/script.obf.js?v=2.6.2"></script>
+  <script src="/install.obf.js?v=2.1.1"></script>
+  <div id="chatbot-root"></div>
+  <script src="/chatbot.obf.js?v=2.2.1"></script>
+
+  <script>
+    function dismissNotice() {
+      const notice = document.getElementById('freeNotification');
+      if (notice) notice.classList.add('hidden');
+      localStorage.setItem('ff_notice_dismissed', 'true');
+    }
+
+    
+    const checkNotice = setInterval(() => {
+      const dashboard = document.getElementById('dashboard');
+      if (dashboard && !dashboard.classList.contains('hidden')) {
+        
+        const isFree = document.getElementById('dashboardStatus')?.textContent.toLowerCase().includes('free');
+        const hasDismissed = localStorage.getItem('ff_notice_dismissed');
+
+        if (isFree && !hasDismissed) {
+          const notice = document.getElementById('freeNotification');
+          if (notice) notice.classList.remove('hidden');
+        }
+        clearInterval(checkNotice);
+      }
+    }, 1000);
+  </script>
+
+  
+  <div id="headerActivationsDropdown" class="dropdown-content hidden"
+    style="position: fixed; top: 60px; right: 20px; width: 300px; background: rgba(10, 10, 10, 0.98); backdrop-filter: blur(25px); -webkit-backdrop-filter: blur(25px); border: 2px solid rgba(255,215,0,0.4); border-radius: 16px; box-shadow: 0 15px 50px rgba(0,0,0,0.8); z-index: 2147483647; padding: 15px;">
+
+    <div
+      style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 8px;">
+      <div id="historyTabs" style="display: flex; gap: 10px;">
+        <button onclick="switchHistoryTab('activations')" id="tabBtn_activations"
+          style="background: none; border: none; color: #ffd700; cursor: pointer; font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; padding: 5px 0; border-bottom: 2px solid #ffd700; transition: 0.3s; opacity: 1;">Activations</button>
+        <button onclick="switchHistoryTab('autolikes')" id="tabBtn_autolikes"
+          style="background: none; border: none; color: #888; cursor: pointer; font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; padding: 5px 0; border-bottom: 2px solid transparent; transition: 0.3s; opacity: 0.6;">Auto-Likes</button>
+        <button onclick="switchHistoryTab('manuallikes')" id="tabBtn_manuallikes"
+          style="background: none; border: none; color: #888; cursor: pointer; font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; padding: 5px 0; border-bottom: 2px solid transparent; transition: 0.3s; opacity: 0.6;">Manual</button>
+      </div>
+      <button onclick="refreshCurrentHistoryTab()"
+        style="background:none; border:none; color:#ffd700; cursor:pointer; font-size:12px; opacity: 0.7;"
+        title="Refresh">
+        <i class="fas fa-sync-alt" id="historyRefreshIcon"></i>
+      </button>
+    </div>
+
+    
+    <div id="tabContent_activations" class="history-tab-content">
+      <div id="headerActivationsList" style="font-size: 11px; color: #ccc; max-height: 300px; overflow-y: auto;">
+        <div style="text-align: center; padding: 20px; opacity: 0.5;">Loading activations...</div>
+      </div>
+    </div>
+
+    
+    <div id="tabContent_autolikes" class="history-tab-content hidden">
+      <div id="headerAutoLikesList" style="font-size: 10px; color: #ccc; max-height: 300px; overflow-y: auto;">
+        <div style="text-align: center; padding: 20px; opacity: 0.5;">Loading auto-activity...</div>
+      </div>
+    </div>
+
+    
+    <div id="tabContent_manuallikes" class="history-tab-content hidden">
+      <div id="headerManualLikesList" style="font-size: 10px; color: #ccc; max-height: 300px; overflow-y: auto;">
+        <div style="text-align: center; padding: 20px; opacity: 0.5;">Loading manual history...</div>
+      </div>
+    </div>
+  </div>
+
+  
+  <a href="/how" class="floating-help-btn" title="How This Works">
+    <i class="fas fa-question"></i>
+  </a>
+
+  <a href="/reseller-program" class="floating-reseller-btn" title="Reseller Partner Program">
+    <i class="fas fa-handshake"></i>
+  </a>
+
+  <!-- ═══ VIP-ONLY 2000 LIKES POSTER POPUP ═══ -->
+  <div id="vipPosterOverlay" style="display:none; position:fixed; inset:0; z-index:100000; background:rgba(0,0,0,0.8); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px); justify-content:center; align-items:center;">
+    <div id="vipPosterCard" style="position:relative; max-width:460px; width:92vw; border-radius:22px; overflow:hidden; box-shadow:0 25px 80px rgba(0,0,0,0.8), 0 0 60px rgba(255,215,0,0.2), 0 0 120px rgba(255,100,0,0.08); animation: vipPosterPopIn 0.45s cubic-bezier(0.16,1,0.3,1) forwards; transform:scale(0.8); opacity:0; border: 1px solid rgba(255,215,0,0.15);">
+      <img src="/images/vip-2000-likes-poster.jpg" alt="FF Likes 2000 Likes Now Available" style="width:100%; display:block;">
+      
+      <!-- Close button -->
+      <button id="vipPosterClose" onclick="closeVipPoster()"
+        style="position:absolute; top:10px; right:10px; width:36px; height:36px; border-radius:50%; border:2px solid rgba(255,255,255,0.3); background:rgba(0,0,0,0.6); color:#fff; font-size:18px; cursor:pointer; display:flex; align-items:center; justify-content:center; backdrop-filter:blur(4px); transition:all 0.2s; z-index:2;">✕</button>
+      
+      <!-- Don't show today checkbox -->
+      <label id="vipPosterDismissLabel" style="position:absolute; bottom:10px; right:12px; display:flex; align-items:center; gap:6px; cursor:pointer; z-index:2; background:rgba(0,0,0,0.65); backdrop-filter:blur(6px); padding:5px 10px; border-radius:8px; border:1px solid rgba(255,255,255,0.1);">
+        <input type="checkbox" id="vipPosterDismissCheck" style="width:14px; height:14px; accent-color:#ffd700; cursor:pointer; margin:0;">
+        <span style="font-size:10px; color:rgba(255,255,255,0.8); font-family:'Outfit',sans-serif; font-weight:500; white-space:nowrap;">Don't show today</span>
+      </label>
+    </div>
+  </div>
+  <style>
+    @keyframes vipPosterPopIn {
+      from { transform: scale(0.8); opacity: 0; }
+      to   { transform: scale(1);   opacity: 1; }
+    }
+    @keyframes vipPosterPopOut {
+      from { transform: scale(1);   opacity: 1; }
+      to   { transform: scale(0.85); opacity: 0; }
+    }
+    #vipPosterClose:hover {
+      background: rgba(255, 50, 50, 0.7);
+      border-color: rgba(255, 50, 50, 0.5);
+      transform: rotate(90deg);
+    }
+    #vipPosterDismissLabel:hover {
+      background: rgba(0,0,0,0.8);
+      border-color: rgba(255,215,0,0.3);
+    }
+  </style>
+
+  
+  <div id="indPopupOverlay" style="display:none; position:fixed; inset:0; z-index:99999; background:rgba(0,0,0,0.75); backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px); justify-content:center; align-items:center;">
+    <div id="indPopupCard" style="position:relative; max-width:420px; width:90vw; border-radius:20px; overflow:hidden; box-shadow:0 20px 60px rgba(0,0,0,0.7), 0 0 40px rgba(255,215,0,0.15); animation: indPopIn 0.4s cubic-bezier(0.16,1,0.3,1) forwards; transform:scale(0.85); opacity:0;">
+      <img src="/ind-popup.jpg" alt="FF Likes Now Available for India" style="width:100%; display:block;">
+      <button id="indPopupClose" onclick="document.getElementById('indPopupOverlay').style.display='none'; sessionStorage.setItem('ind_popup_closed','1');"
+        style="position:absolute; top:10px; right:10px; width:36px; height:36px; border-radius:50%; border:2px solid rgba(255,255,255,0.3); background:rgba(0,0,0,0.55); color:#fff; font-size:18px; cursor:pointer; display:flex; align-items:center; justify-content:center; backdrop-filter:blur(4px); transition:all 0.2s;">✕</button>
+    </div>
+  </div>
+  <style>
+    @keyframes indPopIn {
+      from { transform: scale(0.85); opacity: 0; }
+      to   { transform: scale(1);    opacity: 1; }
+    }
+    #indPopupClose:hover {
+      background: rgba(255, 50, 50, 0.7);
+      border-color: rgba(255, 50, 50, 0.5);
+      transform: rotate(90deg);
+    }
+  </style>
+  <script>
+    
+    (function() {
+      if (sessionStorage.getItem('ind_popup_closed')) return;
+      fetch('/cdn-cgi/trace').then(r => r.text()).then(t => {
+        const m = t.match(/loc=(\w+)/);
+        if (m && m[1] === 'IN') {
+          document.getElementById('indPopupOverlay').style.display = 'flex';
+        }
+      }).catch(() => {});
+      
+      const ov = document.getElementById('indPopupOverlay');
+      if (ov) ov.addEventListener('click', function(e) {
+        if (e.target === ov) {
+          ov.style.display = 'none';
+          sessionStorage.setItem('ind_popup_closed', '1');
+        }
+      });
+    })();
+  </script>
+
+</body>
+
+</html>
